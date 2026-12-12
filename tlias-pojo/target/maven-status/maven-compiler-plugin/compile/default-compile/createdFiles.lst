@@ -1,0 +1,15 @@
+org\example\pojo\OperateLog.class
+org\example\pojo\Result.class
+org\example\pojo\EmpLog.class
+org\example\pojo\ClazzQueryParam.class
+org\example\pojo\Emp.class
+org\example\pojo\StudentQueryParam.class
+org\example\pojo\Clazz.class
+org\example\pojo\Dept.class
+org\example\pojo\LoginResult.class
+org\example\pojo\EmpExpr.class
+org\example\pojo\Student.class
+org\example\pojo\EmpQueryParam.class
+org\example\pojo\ClazzOption.class
+org\example\pojo\JobOption.class
+org\example\pojo\PageResult.class

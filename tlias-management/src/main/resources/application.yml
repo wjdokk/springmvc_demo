@@ -1,0 +1,31 @@
+#数据库连接-图片上传大小
+spring:
+  application:
+    name: tlias-management
+  datasource:
+    url: jdbc:mysql://mysql:3306/tlias
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  servlet:
+    multipart:
+      # 单个文件最大上传大小
+      max-file-size: 10MB
+      # 请求最大上传大小
+      max-request-size: 100MB
+
+#mybatis
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    #驼峰命名映射开关
+    map-underscore-to-camel-case: true
+
+logging:
+  level:
+    org.springframework.jdbc.support.JdbcTransactionManager: debug
+#阿里云OSS
+aliyun:
+  oss:
+    bucketName: webcc12
+    region: cn-beijing

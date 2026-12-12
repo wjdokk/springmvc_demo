@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.example.mapper.LogMapper">
+    <select id="list" resultType="org.example.pojo.OperateLog">
+        select o.id id,o.operate_emp_id operateEmpId,o.operate_time operateTime,
+               o.class_name className,o.method_name methodName,
+               o.method_params methodParams,o.return_value returnValue,o.cost_time costTime,
+               e.name operateEmpName
+        from operate_log o join emp e on o.operate_emp_id = e.id
+    </select>
+</mapper>
