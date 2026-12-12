@@ -26,9 +26,16 @@ public class LoginController {
         }
         return Result.error("用户名或密码错误");
     }
+
     @PostMapping("/query")
-    public Result query(@RequestBody Emp emp){
-        log.info("查询：{}",emp);
+    public Result query(@RequestBody Emp emp) {
+        log.info("查询：{}", emp);
         return Result.success();
+    }
+    @PostMapping("/logout")
+    public Result logout(){
+        log.info("退出登录");
+       return Result.success();
+
     }
 }
