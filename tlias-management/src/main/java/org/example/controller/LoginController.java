@@ -26,4 +26,9 @@ public class LoginController {
         }
         return Result.error("用户名或密码错误");
     }
+    @PostMapping("/logout")
+    public Result logout(){
+        log.info("退出登录");
+       return Result.success();
+    }
 }
